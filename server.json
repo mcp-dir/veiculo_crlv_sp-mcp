@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.mcp-dir/veiculo_crlv_sp-mcp",
+  "title": "CRLV-e São Paulo",
+  "description": "Looks up the license (CRLV-e) of a vehicle registered in São Paulo from its plate, with RENAVAM, cha",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/mcp-dir/veiculo_crlv_sp-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.mcp.ai/p_veiculo_crlv_sp"
+    }
+  ]
+}
